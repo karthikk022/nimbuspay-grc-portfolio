@@ -41,15 +41,4 @@ Average score falls from 11.4 to 5.4. All residual risks are within appetite.
 - Likelihood is judgement based; the rationale for each score is written in the Register so it can be challenged.
 - Rupee bands in the impact scale are illustrative.
 
-## 5. Interview talking points
-- **"Walk me through your project":** scope, assets, method, top risks, treatment, residual result (2 minutes).
-- **Why 5x5?** Enough granularity to rank risks, simple enough for management. Qualitative because we lack loss data.
-- **Inherent vs residual?** Inherent is the exposure with no new controls; residual is what remains after treatment and must fit appetite.
-- **Why Accept R18?** Score 4 (Low), no sensitive data on that network, production access separately protected, owner signs off.
-- **Why Transfer R19?** Controls cannot remove financial exposure; insurance covers the rest.
-- **Why Avoid R20?** Best control for card data is not holding it (PCI scope reduction).
-- **How do you keep it current?** Review quarterly, after incidents and after major changes.
-- **Be ready to change a score and explain it.** Change a likelihood in the Register and show the summary updating.
 
-## 6. Next projects that build on this
-Gap analysis against ISO 27001 Annex A, policy set, mock internal audit, and DPDP/ISO/SOC 2 control mapping.
