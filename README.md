@@ -35,13 +35,4 @@ ISO/IEC 27001:2022 (Annex A), ISO/IEC 27005 and NIST SP 800-30 (risk method), PC
 ## Important note
 NimbusPay, its assets, scores, evidence and findings are invented for learning. Nothing here describes a real organisation.
 
-## 2-minute interview pitch
-"I built a GRC programme for a fictional fintech to show the full cycle. First I did a risk assessment: 13 assets and 20 risks, scored likelihood times impact on a 5x5 matrix, before and after treatment. Two risks were Critical, phishing account takeover and leaked cloud keys. Second, I ran an ISO 27001 gap analysis across 93 Annex A controls, linked each gap to a risk, and found 17 high-priority gaps, mostly in incident response and vulnerability management. Third, I wrote four policies to close those gaps: incident response, access control, acceptable use and backup and continuity. Finally, I ran a mock internal audit with 24 tests and found 9 issues, the most serious being credentials stored in code. The result was a partially effective rating, with owners and dates for each fix. What I learned is that risk, controls, policy and audit have to point at each other, or they stop being useful."
 
-## Questions to be ready for
-- Why that score for a given risk? What would change it?
-- Inherent vs residual risk; risk appetite; the four treatment options.
-- What is a Statement of Applicability?
-- Policy vs standard vs procedure.
-- Condition, criteria, cause, effect in an audit finding.
-- Which finding would you fix first, and why?
